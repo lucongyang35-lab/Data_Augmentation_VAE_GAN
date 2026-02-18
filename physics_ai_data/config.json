@@ -1,0 +1,26 @@
+{
+  "default_settings": {
+    "device": "auto",
+    "batch_size": 32,
+    "gan_epochs": 300,
+    "vae_epochs": 200,
+    "n_samples": 200,
+    "default_mode": "hybrid",
+    "include_extreme": true,
+    "random_seed": 42
+  },
+  "model_params": {
+    "input_dim": 8,
+    "output_dim": 2,
+    "latent_dim": 16,
+    "freeze_decoder_epochs": 50
+  },
+  "physical_params": {
+    "Ea": 25000.0,
+    "T_ref": 323.15,
+    "phi_max": 0.92,
+    "shear_lambda": 0.2,
+    "shear_m": 0.7,
+    "eta_inf_ratio": 0.4
+  }
+}
